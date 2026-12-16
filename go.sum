@@ -80,5 +80,5 @@ gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
 gopkg.in/yaml.v3 v3.0.1/go.mod h1:K4uyk7z7BCEPqu6E+C64Yfv1cQ7kz7rIZviUmN+EgEM=
 namespacelabs.dev/go-ids v0.0.0-20221124082625-9fc72ee06af7 h1:8NlnfPlzDSJr8TYV/qarIWwhjLd1gOXf3Jme0M/oGBM=
 namespacelabs.dev/go-ids v0.0.0-20221124082625-9fc72ee06af7/go.mod h1:J+Sd+ngeffnCsaO/M7zgs2bR8Klq/ZBhS0+bbnDEH2M=
-namespacelabs.dev/integrations v0.0.11-0.20261112110900-3b5e484d4fbf h1:whh8zq6hMHHs4iXf/essoWWBqVzpRsmN2dIrgO0ccZw=
-namespacelabs.dev/integrations v0.0.11-0.20261112110900-3b5e484d4fbf/go.mod h1:aLNzBF7lgl10PCEKjwJRfZ81c+yqtyKYxKaKcniGpdM=
+namespacelabs.dev/integrations v0.0.11 h1:57pGtANdMJIi27bPNxbqT8INhG0ksj1XTOcbaOw/fhk=
+namespacelabs.dev/integrations v0.0.11/go.mod h1:aLNzBF7lgl10PCEKjwJRfZ81c+yqtyKYxKaKcniGpdM=
